@@ -167,14 +167,6 @@ function Home() {
   </div>
 </div>
 
-        {/* <div className='flex justify-center items-center'>
-          <div>
-            <h1 className='flex items-center justify-center text-2xl font-semibold p-4'><Dot />Our Project</h1>
-            <h1 className='md:text-6xl text-2xl font-bold m-4 '>Dedicated to Building Excellence.</h1>
-            <p className='text-center w-200 ml-12'>Interdum et malesuada fames ac ante ipsum primis in faucibus. Nam euismod, risus non molestie elementum, metus urna ullamcorper justo, quis vulputate nulla ante condimentum.</p>
-          </div>
-
-        </div> */}
         <div className='grid md:grid-cols-4 grid-cols-1 gap-4 p-10'>
           <div className='relative' data-aos="fade-right">
             <img src={p1} alt="" className='h-100 w-900' />

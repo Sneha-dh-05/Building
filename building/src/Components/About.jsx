@@ -1,10 +1,6 @@
 import Asection from "./Asection"
 function About() {
-  
-
-  
-
-   
+ 
   return (
     <div className="">
       {/* Hero image / title */}
